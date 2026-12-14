@@ -1,0 +1,6 @@
+{
+  "name": "REBO — 나만의 회복탄력성 다이어리",
+  "description": "회복탄력성(RS) 자가진단부터 표지 색상 커스텀, 월간 감정 그래프·빙고, 주간 강점 기록, 리보 스티커 다꾸까지 함께하는 감성 디지털 다이어리",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
